@@ -8,4 +8,4 @@ The website at https://learning.karasevych.com: a book on learning techniques, a
 - `public/*.pdf`: the book, and the guide and book in one linked file
 - `public/audio/`: one MP3 per chapter, and `book.json` with the text and timings
 
-Static files with no build step. Every push to `main` goes live through Vercel.
+Static files. Vercel downloads this repository when it builds, so after a push, redeploy the `learning` project in Vercel. To make that automatic, connect the project to this repository in Vercel under Settings, Git.
